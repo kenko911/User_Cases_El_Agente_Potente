@@ -1,0 +1,25 @@
+[Phase stability] Queried 32 MP entries for As-Li-Te (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'Li12As4Te16' (repeats=10, batch_size=10)
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -106.103775 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -106.680756 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -106.164932 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -106.139053 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -107.138985 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -105.852875 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -106.002647 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -106.244759 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -106.587090 eV.
+Relaxation done for As4Li12Te16 (steps≤1000, fmax=0.1). Energy: -107.163612 eV.
+[Phase stability] Built phase diagram from 32 ML-relaxed MP entries.
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1324 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1144 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1305 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1313 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1001 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1402 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1356 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1280 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] Filtered As4Li12Te16: e_above_hull=0.1173 eV/atom ranked outside top-1 kept for reduced composition Li3Te4As
+[Phase stability] As4Li12Te16 passed: e_above_hull=0.0993 eV/atom
+[AI routing] Properties: ['MLFFIonicConductivity'] (conf=1.00) Only the ionic conductivity calculation is requested after structure selection. No other properties (elasticity, phonons, DOS, adsorption, NEB) are mentioned or implied in the user query.
+Ionic conductivity done for As4Li12Te16 from direct MD at [300] K. Sigma=43.16 mS/cm at 300 K.

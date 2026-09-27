@@ -1,0 +1,25 @@
+[Phase stability] Queried 42 MP entries for Br-Ge-K (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'KGeBr3' (repeats=10, batch_size=10)
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.650185 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.661729 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.662157 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.647922 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.646660 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.649618 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.634089 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.655400 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.662340 eV.
+Relaxation done for Br3GeK (steps≤1000, fmax=0.1). Energy: -15.661770 eV.
+[Phase stability] Built phase diagram from 42 ML-relaxed MP entries.
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0330 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0307 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0306 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0335 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0337 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0331 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0362 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0320 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[Phase stability] Br3GeK passed: e_above_hull=0.0306 eV/atom
+[Phase stability] Filtered Br3GeK: e_above_hull=0.0307 eV/atom ranked outside top-1 kept for reduced composition KGeBr3
+[AI routing] Properties: ['MLFFDensityOfStates'] (conf=1.00) Although the workflow involves structure generation, relaxation, and phase stability analysis, the only property calculation requested for the final selected structure is the electronic density of states/bandgap. No other property nodes are relevant to the user query.
+DOS done for Br3GeK. Bandgap=1.5136085748672485 eV, Fermi=-6.9955902099609375 eV.

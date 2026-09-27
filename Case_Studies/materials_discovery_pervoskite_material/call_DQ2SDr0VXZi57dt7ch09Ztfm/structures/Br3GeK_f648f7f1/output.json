@@ -1,0 +1,165 @@
+{
+  "chemical_formula": "Br3GeK",
+  "phase_stability_assessment": {
+    "cutoff": 5.0,
+    "e_above_hull": 0.033136367797852895,
+    "filter_reason": "top_n_per_composition",
+    "instance_iri": "https://elagente.ca/ontomlff/MLFFPhaseStabilityAssessment_cfc4880a-eea7-4a03-95af-20cad431fc1d",
+    "passed": false,
+    "phase_diagram_iri": "https://elagente.ca/ontomlff/MLFFPhaseDiagram_65f35b92-0c1b-4770-b921-ff34df7194a5",
+    "rdfs_comment": [],
+    "rdfs_label": []
+  },
+  "properties": {
+    "phase_stability": {
+      "chemical_formula": "Br3GeK",
+      "error": "e_above_hull=0.0331 eV/atom ranked outside top-1 kept for this composition",
+      "instance_iri": "https://elagente.ca/ontomlff/MLFFPhaseStabilityFilteredResult_c52b3498-04de-4df8-84d8-7f2806e79c89",
+      "rdfs_comment": [],
+      "rdfs_label": []
+    }
+  },
+  "structure": {
+    "@class": "Structure",
+    "@module": "pymatgen.core.structure",
+    "charge": 0.0,
+    "lattice": {
+      "a": 5.607460068710657,
+      "alpha": 89.04269718741668,
+      "b": 5.649840983570256,
+      "beta": 90.55819827319651,
+      "c": 5.647666844448517,
+      "gamma": 91.63028872439843,
+      "matrix": [
+        [
+          5.606560322665682,
+          -0.0883410376726037,
+          -0.047808279181991674
+        ],
+        [
+          -0.07123447323403831,
+          5.649064130835897,
+          0.06085421231486628
+        ],
+        [
+          -0.006344750919512372,
+          0.03345222753558305,
+          5.647564207558135
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "volume": 178.82011179226905
+    },
+    "properties": {
+      "charge": 0.0,
+      "multiplicity": 1
+    },
+    "sites": [
+      {
+        "abc": [
+          0.19955520124197007,
+          0.8809061459974238,
+          0.35447303522032925
+        ],
+        "label": "K",
+        "properties": {},
+        "species": [
+          {
+            "element": "K",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          1.0538183450698848,
+          4.970524311065675,
+          2.045975685119629
+        ]
+      },
+      {
+        "abc": [
+          0.6405411533337608,
+          0.3996555144489049,
+          0.8786937207244618
+        ],
+        "label": "Ge",
+        "properties": {},
+        "species": [
+          {
+            "element": "Ge",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          3.5571882724761954,
+          2.230487823486328,
+          4.9561767578125
+        ]
+      },
+      {
+        "abc": [
+          0.6391426758810806,
+          0.8560680694702746,
+          0.8357592062920604
+        ],
+        "label": "Br",
+        "properties": {},
+        "species": [
+          {
+            "element": "Br",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          3.5171077251434313,
+          4.807478904724122,
+          4.741542816162109
+        ]
+      },
+      {
+        "abc": [
+          0.16994686930919012,
+          0.34682900816682954,
+          0.8672271637506348
+        ],
+        "label": "Br",
+        "properties": {},
+        "species": [
+          {
+            "element": "Br",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          0.9226088523864744,
+          1.9732567071914675,
+          4.910702228546143
+        ]
+      },
+      {
+        "abc": [
+          0.6680662962634248,
+          0.4024631396926973,
+          0.3325790410555795
+        ],
+        "label": "Br",
+        "properties": {},
+        "species": [
+          {
+            "element": "Br",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          3.7147746086120597,
+          2.2256479263305664,
+          1.8708139657974245
+        ]
+      }
+    ]
+  },
+  "structure_iri": "https://elagente.ca/grafico/ConceptualAtoms_08b3a656-6dd5-4f13-ae05-79b5e74f3bfd"
+}

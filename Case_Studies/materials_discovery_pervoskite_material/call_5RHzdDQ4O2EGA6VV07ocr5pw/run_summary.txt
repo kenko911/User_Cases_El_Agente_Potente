@@ -1,0 +1,25 @@
+[Phase stability] Queried 39 MP entries for Cl-Cs-Sn (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'CsSnCl3' (repeats=10, batch_size=10)
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.399445 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.393568 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.401722 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.401197 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.395575 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.407715 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.403610 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.406403 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.390793 eV.
+Relaxation done for Cl3CsSn (steps≤1000, fmax=0.1). Energy: -17.407867 eV.
+[Phase stability] Built phase diagram from 39 ML-relaxed MP entries.
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0167 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0179 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0163 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0164 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0176 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0151 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0159 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0154 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Filtered Cl3CsSn: e_above_hull=0.0185 eV/atom ranked outside top-1 kept for reduced composition CsSnCl3
+[Phase stability] Cl3CsSn passed: e_above_hull=0.0151 eV/atom
+[AI routing] Properties: ['MLFFDensityOfStates'] (conf=1.00) Only the electronic DOS/bandgap is requested for the final selected structure. No other properties are needed.
+DOS done for Cl3CsSn. Bandgap=1.3122706413269043 eV, Fermi=-9.395599365234375 eV.

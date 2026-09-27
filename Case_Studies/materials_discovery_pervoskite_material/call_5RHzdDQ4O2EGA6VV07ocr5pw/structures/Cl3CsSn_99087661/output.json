@@ -1,0 +1,165 @@
+{
+  "chemical_formula": "Cl3CsSn",
+  "phase_stability_assessment": {
+    "cutoff": 5.0,
+    "e_above_hull": 0.01625633239746227,
+    "filter_reason": "top_n_per_composition",
+    "instance_iri": "https://elagente.ca/ontomlff/MLFFPhaseStabilityAssessment_8d9e5145-c8d5-40ee-a4bc-8c4b165cb616",
+    "passed": false,
+    "phase_diagram_iri": "https://elagente.ca/ontomlff/MLFFPhaseDiagram_11e2437a-8016-4bf8-b5ca-7cadc45da288",
+    "rdfs_comment": [],
+    "rdfs_label": []
+  },
+  "properties": {
+    "phase_stability": {
+      "chemical_formula": "Cl3CsSn",
+      "error": "e_above_hull=0.0163 eV/atom ranked outside top-1 kept for this composition",
+      "instance_iri": "https://elagente.ca/ontomlff/MLFFPhaseStabilityFilteredResult_6d5a313a-c1bb-4594-ae0c-56b91735048c",
+      "rdfs_comment": [],
+      "rdfs_label": []
+    }
+  },
+  "structure": {
+    "@class": "Structure",
+    "@module": "pymatgen.core.structure",
+    "charge": 0.0,
+    "lattice": {
+      "a": 5.674230361226589,
+      "alpha": 89.96725110968902,
+      "b": 5.645056982885832,
+      "beta": 89.42885817509881,
+      "c": 5.64719753486381,
+      "gamma": 89.93906160322864,
+      "matrix": [
+        [
+          5.674197812836523,
+          -0.0010202520648500213,
+          0.01919198146548162
+        ],
+        [
+          0.007017905898718678,
+          5.645052611470169,
+          0.00032055999043715107
+        ],
+        [
+          0.03719265333915336,
+          0.002860892141424349,
+          5.647074332750158
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "volume": 180.8782639622847
+    },
+    "properties": {
+      "charge": 0.0,
+      "multiplicity": 1
+    },
+    "sites": [
+      {
+        "abc": [
+          0.9047833174829676,
+          0.006687906751551661,
+          0.5320474104820483
+        ],
+        "label": "Cs",
+        "properties": {},
+        "species": [
+          {
+            "element": "Cs",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          5.153754711151123,
+          0.0383526086807251,
+          3.0218780040740967
+        ]
+      },
+      {
+        "abc": [
+          0.3850348795552522,
+          0.5140223641124845,
+          0.023737265465155956
+        ],
+        "label": "Sn",
+        "properties": {},
+        "species": [
+          {
+            "element": "Sn",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          2.1892542839050293,
+          2.9013583660125732,
+          0.14160045981407166
+        ]
+      },
+      {
+        "abc": [
+          0.8657250548737994,
+          0.5311107522102343,
+          0.04582881951841145
+        ],
+        "label": "Cl",
+        "properties": {},
+        "species": [
+          {
+            "element": "Cl",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          4.917726993560792,
+          2.9973959922790527,
+          0.27558398246765137
+        ]
+      },
+      {
+        "abc": [
+          0.36211754722758205,
+          0.009038014836752522,
+          0.018525897311658695
+        ],
+        "label": "Cl",
+        "properties": {},
+        "species": [
+          {
+            "element": "Cl",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          2.055479049682617,
+          0.05070361867547035,
+          0.11156976968050003
+        ]
+      },
+      {
+        "abc": [
+          0.35632688217986774,
+          0.510643349887323,
+          0.5094508669796438
+        ],
+        "label": "Cl",
+        "properties": {},
+        "species": [
+          {
+            "element": "Cl",
+            "occu": 1
+          }
+        ],
+        "xyz": [
+          2.0444006919860835,
+          2.883702516555786,
+          2.883909225463867
+        ]
+      }
+    ]
+  },
+  "structure_iri": "https://elagente.ca/grafico/ConceptualAtoms_59dc1f74-1ff5-4c25-813c-eb3a2780d578"
+}

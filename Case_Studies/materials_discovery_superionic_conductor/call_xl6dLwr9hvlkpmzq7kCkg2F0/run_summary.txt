@@ -1,0 +1,25 @@
+[Phase stability] Queried 43 MP entries for Li-Sb-Te (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'Li12Sb4Te16' (repeats=10, batch_size=10)
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -104.635262 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -105.681129 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -106.099388 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -105.791428 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -105.143280 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -105.273270 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -105.433235 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -105.000877 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -105.652283 eV.
+Relaxation done for Li12Sb4Te16 (steps≤1000, fmax=0.1). Energy: -104.724503 eV.
+[Phase stability] Built phase diagram from 43 ML-relaxed MP entries.
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1495 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1169 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Li12Sb4Te16 passed: e_above_hull=0.1038 eV/atom
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1134 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1336 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1296 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1246 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1381 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1178 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[Phase stability] Filtered Li12Sb4Te16: e_above_hull=0.1467 eV/atom ranked outside top-1 kept for reduced composition Li3SbTe4
+[AI routing] Properties: ['MLFFIonicConductivity'] (conf=1.00) Only Li ionic conductivity at 300 K via direct MD is requested after structure selection. No other properties are needed.
+Ionic conductivity done for Li12Sb4Te16 from direct MD at [300] K. Sigma=65.44 mS/cm at 300 K.

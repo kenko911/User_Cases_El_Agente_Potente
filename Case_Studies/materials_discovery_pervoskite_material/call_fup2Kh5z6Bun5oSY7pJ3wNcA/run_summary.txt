@@ -1,0 +1,25 @@
+[Phase stability] Queried 43 MP entries for Ge-I-Rb (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'RbGeI3' (repeats=10, batch_size=10)
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.926018 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.925999 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.925344 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.925851 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.898003 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.896562 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.900166 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.928135 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.916372 eV.
+Relaxation done for GeI3Rb (steps≤1000, fmax=0.1). Energy: -13.929819 eV.
+[Phase stability] Built phase diagram from 43 ML-relaxed MP entries.
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0248 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0248 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0250 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0249 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0304 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0307 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0300 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0244 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] Filtered GeI3Rb: e_above_hull=0.0267 eV/atom ranked outside top-1 kept for reduced composition RbGeI3
+[Phase stability] GeI3Rb passed: e_above_hull=0.0241 eV/atom
+[AI routing] Properties: ['MLFFDensityOfStates'] (conf=1.00) The workflow involves structure generation, relaxation, and phase stability filtering, but the only property calculation requested for the final structure is the electronic density of states/band gap. No other property nodes are relevant to the user's query.
+DOS done for GeI3Rb. Bandgap=1.6086338758468628 eV, Fermi=-7.29559326171875 eV.

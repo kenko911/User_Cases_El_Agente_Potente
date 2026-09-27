@@ -1,0 +1,25 @@
+[Phase stability] Queried 44 MP entries for Bi-Li-Se (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'Li12Bi4Se16' (repeats=10, batch_size=10)
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -118.639328 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -117.478455 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -117.898956 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -118.038872 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -117.388275 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -118.119942 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -117.468178 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -117.926247 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -117.642944 eV.
+Relaxation done for Bi4Li12Se16 (steps≤1000, fmax=0.1). Energy: -117.841736 eV.
+[Phase stability] Built phase diagram from 44 ML-relaxed MP entries.
+[Phase stability] Bi4Li12Se16 passed: e_above_hull=0.0755 eV/atom
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.1118 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.0987 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.0943 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.1146 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.0918 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.1121 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.0978 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.1067 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[Phase stability] Filtered Bi4Li12Se16: e_above_hull=0.1005 eV/atom ranked outside top-1 kept for reduced composition Li3BiSe4
+[AI routing] Properties: ['MLFFIonicConductivity'] (conf=1.00) Only the ionic conductivity calculation at 300 K using direct MD is requested after structure selection. No other properties are needed per the user query.
+Ionic conductivity done for Bi4Li12Se16 from direct MD at [300] K. Sigma=5.892 mS/cm at 300 K.

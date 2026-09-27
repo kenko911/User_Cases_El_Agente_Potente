@@ -1,0 +1,25 @@
+[Phase stability] Queried 33 MP entries for Li-Sb-Se (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'Li12Sb4Se16' (repeats=10, batch_size=10)
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.802292 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.513290 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.190292 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.440025 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.697380 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.927322 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.976860 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -118.252907 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -117.623520 eV.
+Relaxation done for Li12Sb4Se16 (steps≤1000, fmax=0.1). Energy: -118.765587 eV.
+[Phase stability] Built phase diagram from 33 ML-relaxed MP entries.
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.0919 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.1009 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.1110 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.1032 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.0951 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.0880 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.0864 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.0778 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Filtered Li12Sb4Se16: e_above_hull=0.0975 eV/atom ranked outside top-1 kept for reduced composition Li3SbSe4
+[Phase stability] Li12Sb4Se16 passed: e_above_hull=0.0618 eV/atom
+[AI routing] Properties: ['MLFFIonicConductivity'] (conf=1.00) Only MLFFIonicConductivity is required, as the user wants ionic conductivity at 300 K with specific MD settings. Other property nodes are not requested.
+Ionic conductivity done for Li12Sb4Se16 from direct MD at [300] K. Sigma=6.565 mS/cm at 300 K.

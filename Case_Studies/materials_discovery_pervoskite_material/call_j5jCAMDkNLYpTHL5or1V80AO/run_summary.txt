@@ -1,0 +1,25 @@
+[Phase stability] Queried 42 MP entries for Ge-I-K (DFT hull threshold=0.2 eV/atom)
+Generated 10 structure(s) via 'ALEX_MP20_CSP' for 'KGeI3' (repeats=10, batch_size=10)
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.826166 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.824961 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.837737 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.839605 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.842120 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.820478 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.829926 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.820263 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.824611 eV.
+Relaxation done for GeI3K (steps≤1000, fmax=0.1). Energy: -13.849537 eV.
+[Phase stability] Built phase diagram from 42 ML-relaxed MP entries.
+[Phase stability] Filtered GeI3K: e_above_hull=0.0626 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0628 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0603 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0599 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0594 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0637 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0618 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0638 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] Filtered GeI3K: e_above_hull=0.0629 eV/atom ranked outside top-1 kept for reduced composition KGeI3
+[Phase stability] GeI3K passed: e_above_hull=0.0579 eV/atom
+[AI routing] Properties: ['MLFFDensityOfStates'] (conf=1.00) The workflow involves structure generation, relaxation, and phase stability screening, but the only property calculation requested for the final selected structure is the electronic density of states/band gap. No other property nodes are relevant to the user's query.
+DOS done for GeI3K. Bandgap=1.2848598957061768 eV, Fermi=-7.645599365234375 eV.
