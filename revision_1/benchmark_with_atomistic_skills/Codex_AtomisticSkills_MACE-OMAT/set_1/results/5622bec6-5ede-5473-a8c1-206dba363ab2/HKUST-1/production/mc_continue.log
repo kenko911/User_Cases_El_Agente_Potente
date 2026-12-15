@@ -1,0 +1,252 @@
+MC Step     Time     Epot[eV]     Move Statistics
+0      21:06:55  -1085.92658         Initializing
+20     21:06:56  -1085.92658       move:Translate          accepted:0         attempted:4     max_delta:5.000                    
+40     21:06:57  -1108.84286       move:Translate          accepted:0         attempted:8     max_delta:5.000                    
+60     21:06:58  -1108.89454          move:Delete          accepted:2        attempted:16       species_tag:1         n_species:1     n_cavities: 892
+80     21:07:00  -1085.92658          move:Delete          accepted:4        attempted:25       species_tag:1         n_species:0     n_cavities: 892
+100    21:07:00  -1085.92658       move:Translate          accepted:3        attempted:19     max_delta:5.000                    
+120    21:07:01  -1108.94628          move:Insert          accepted:8        attempted:40       species_tag:1         n_species:1     n_cavities: 889
+140    21:07:01  -1085.92658          move:Insert          accepted:8        attempted:47       species_tag:1         n_species:0     n_cavities: 892
+160    21:07:02  -1108.98335          move:Rotate          accepted:6        attempted:29   max_delta:180.000                    
+180    21:07:03  -1131.99113          move:Delete          accepted:8        attempted:49       species_tag:1         n_species:2     n_cavities: 889
+200    21:07:05  -1108.96812          move:Delete          accepted:9        attempted:54       species_tag:1         n_species:1     n_cavities: 890
+220    21:07:06  -1108.96812          move:Insert         accepted:10        attempted:72       species_tag:1         n_species:1     n_cavities: 890
+240    21:07:08  -1108.96812          move:Insert         accepted:10        attempted:78       species_tag:1         n_species:1     n_cavities: 890
+260    21:07:09  -1131.92249          move:Insert         accepted:12        attempted:85       species_tag:1         n_species:2     n_cavities: 887
+280    21:07:11  -1131.92249          move:Delete         accepted:12        attempted:72       species_tag:1         n_species:2     n_cavities: 887
+300    21:07:12  -1131.84112          move:Insert         accepted:16       attempted:101       species_tag:1         n_species:2     n_cavities: 888
+320    21:07:12  -1085.92658       move:Translate          accepted:6        attempted:63     max_delta:5.000                    
+340    21:07:13  -1108.87124          move:Insert         accepted:19       attempted:115       species_tag:1         n_species:1     n_cavities: 890
+360    21:07:14  -1085.92658          move:Insert         accepted:19       attempted:124       species_tag:1         n_species:0     n_cavities: 892
+380    21:07:15  -1085.92658          move:Delete         accepted:19       attempted:101       species_tag:1         n_species:0     n_cavities: 892
+400    21:07:15  -1085.92658       move:Translate          accepted:7        attempted:82     max_delta:5.000                    
+420    21:07:16  -1131.81626          move:Insert         accepted:23       attempted:146       species_tag:1         n_species:2     n_cavities: 889
+440    21:07:17  -1085.92658          move:Rotate         accepted:11        attempted:78   max_delta:180.000                    
+460    21:07:17  -1085.92658          move:Insert         accepted:24       attempted:162       species_tag:1         n_species:0     n_cavities: 892
+480    21:07:18  -1108.85372          move:Rotate         accepted:12        attempted:84   max_delta:180.000                    
+500    21:07:18  -1108.82739          move:Rotate         accepted:12        attempted:87   max_delta:180.000                    
+520    21:07:19  -1085.92658          move:Insert         accepted:27       attempted:182       species_tag:1         n_species:0     n_cavities: 892
+540    21:07:19  -1085.92658          move:Insert         accepted:27       attempted:187       species_tag:1         n_species:0     n_cavities: 892
+560    21:07:20  -1085.92658          move:Insert         accepted:27       attempted:194       species_tag:1         n_species:0     n_cavities: 892
+580    21:07:20  -1085.92658          move:Rotate         accepted:12       attempted:104   max_delta:180.000                    
+600    21:07:21  -1085.92658          move:Rotate         accepted:12       attempted:106   max_delta:180.000                    
+620    21:07:21  -1085.92658          move:Insert         accepted:30       attempted:216       species_tag:1         n_species:0     n_cavities: 892
+640    21:07:22  -1085.92658          move:Delete         accepted:30       attempted:185       species_tag:1         n_species:0     n_cavities: 892
+660    21:07:22  -1108.79162          move:Insert         accepted:31       attempted:225       species_tag:1         n_species:1     n_cavities: 892
+680    21:07:22  -1085.92658          move:Delete         accepted:33       attempted:199       species_tag:1         n_species:0     n_cavities: 892
+700    21:07:23  -1108.85660       move:Translate          accepted:9       attempted:136     max_delta:5.000                    
+720    21:07:23  -1085.92658          move:Delete         accepted:35       attempted:210       species_tag:1         n_species:0     n_cavities: 892
+740    21:07:24  -1085.92658          move:Insert         accepted:36       attempted:247       species_tag:1         n_species:0     n_cavities: 892
+760    21:07:25  -1085.92658          move:Insert         accepted:37       attempted:255       species_tag:1         n_species:0     n_cavities: 892
+780    21:07:25  -1085.92658          move:Delete         accepted:40       attempted:229       species_tag:1         n_species:0     n_cavities: 892
+800    21:07:26  -1085.92658          move:Delete         accepted:40       attempted:238       species_tag:1         n_species:0     n_cavities: 892
+820    21:07:26  -1108.86487          move:Insert         accepted:42       attempted:275       species_tag:1         n_species:1     n_cavities: 889
+840    21:07:27  -1085.92658          move:Delete         accepted:42       attempted:249       species_tag:1         n_species:0     n_cavities: 892
+860    21:07:27  -1085.92658          move:Delete         accepted:43       attempted:257       species_tag:1         n_species:0     n_cavities: 892
+880    21:07:27  -1085.92658          move:Delete         accepted:43       attempted:265       species_tag:1         n_species:0     n_cavities: 892
+900    21:07:28  -1085.92658       move:Translate         accepted:12       attempted:176     max_delta:5.000                    
+920    21:07:28  -1085.92658          move:Insert         accepted:45       attempted:308       species_tag:1         n_species:0     n_cavities: 892
+940    21:07:29  -1085.92658          move:Delete         accepted:46       attempted:283       species_tag:1         n_species:0     n_cavities: 892
+960    21:07:30  -1085.92658          move:Delete         accepted:49       attempted:294       species_tag:1         n_species:0     n_cavities: 892
+980    21:07:30  -1085.92658          move:Rotate         accepted:14       attempted:165   max_delta:180.000                    
+1000   21:07:31  -1085.92658          move:Insert         accepted:51       attempted:338       species_tag:1         n_species:0     n_cavities: 892
+1020   21:07:32  -1108.94342          move:Insert         accepted:52       attempted:345       species_tag:1         n_species:1     n_cavities: 889
+1040   21:07:33  -1131.88692          move:Delete         accepted:51       attempted:316       species_tag:1         n_species:2     n_cavities: 889
+1060   21:07:35  -1108.94342          move:Delete         accepted:52       attempted:322       species_tag:1         n_species:1     n_cavities: 892
+1080   21:07:37  -1108.94342          move:Rotate         accepted:15       attempted:183   max_delta:180.000                    
+1100   21:07:38  -1108.87640          move:Delete         accepted:54       attempted:337       species_tag:1         n_species:1     n_cavities: 890
+1120   21:07:38  -1085.92658          move:Delete         accepted:55       attempted:347       species_tag:1         n_species:0     n_cavities: 892
+1140   21:07:39  -1108.86437          move:Insert         accepted:56       attempted:384       species_tag:1         n_species:1     n_cavities: 892
+1160   21:07:41  -1154.76841          move:Delete         accepted:55       attempted:358       species_tag:1         n_species:3     n_cavities: 890
+1180   21:07:42  -1131.87305          move:Insert         accepted:58       attempted:396       species_tag:1         n_species:2     n_cavities: 886
+1200   21:07:43  -1108.95846          move:Delete         accepted:58       attempted:369       species_tag:1         n_species:1     n_cavities: 892
+1220   21:07:45  -1154.85631          move:Insert         accepted:61       attempted:407       species_tag:1         n_species:3     n_cavities: 883
+1240   21:07:46  -1154.93965          move:Delete         accepted:60       attempted:377       species_tag:1         n_species:3     n_cavities: 886
+1260   21:07:48  -1154.96659          move:Rotate         accepted:24       attempted:225   max_delta:180.000                    
+1280   21:07:49  -1131.95546       move:Translate         accepted:19       attempted:237     max_delta:5.000                    
+1300   21:07:51  -1108.92366          move:Delete         accepted:63       attempted:393       species_tag:1         n_species:1     n_cavities: 892
+1320   21:07:52  -1108.93933          move:Delete         accepted:63       attempted:401       species_tag:1         n_species:1     n_cavities: 892
+1340   21:07:54  -1108.93771          move:Rotate         accepted:27       attempted:241   max_delta:180.000                    
+1360   21:07:55  -1108.90993          move:Delete         accepted:64       attempted:414       species_tag:1         n_species:1     n_cavities: 892
+1380   21:07:56  -1108.97178          move:Delete         accepted:66       attempted:420       species_tag:1         n_species:1     n_cavities: 891
+1400   21:07:58  -1108.97178          move:Delete         accepted:66       attempted:427       species_tag:1         n_species:1     n_cavities: 892
+1420   21:07:59  -1108.97178          move:Rotate         accepted:31       attempted:255   max_delta:180.000                    
+1440   21:08:01  -1108.90962          move:Insert         accepted:70       attempted:481       species_tag:1         n_species:1     n_cavities: 889
+1460   21:08:02  -1154.87592          move:Delete         accepted:69       attempted:441       species_tag:1         n_species:3     n_cavities: 890
+1480   21:08:03  -1131.92664          move:Insert         accepted:74       attempted:500       species_tag:1         n_species:2     n_cavities: 888
+1500   21:08:05  -1131.84927          move:Delete         accepted:73       attempted:450       species_tag:1         n_species:2     n_cavities: 889
+1520   21:08:06  -1131.84927          move:Rotate         accepted:33       attempted:269   max_delta:180.000                    
+1540   21:08:07  -1085.92658          move:Delete         accepted:76       attempted:458       species_tag:1         n_species:0     n_cavities: 892
+1560   21:08:08  -1085.92658          move:Insert         accepted:78       attempted:529       species_tag:1         n_species:0     n_cavities: 892
+1580   21:08:08  -1108.86551       move:Translate         accepted:24       attempted:293     max_delta:5.000                    
+1600   21:08:09  -1085.92658          move:Delete         accepted:82       attempted:477       species_tag:1         n_species:0     n_cavities: 892
+1620   21:08:09  -1085.92658          move:Insert         accepted:82       attempted:544       species_tag:1         n_species:0     n_cavities: 892
+1640   21:08:10  -1085.92658          move:Delete         accepted:85       attempted:487       species_tag:1         n_species:0     n_cavities: 892
+1660   21:08:10  -1085.92658          move:Rotate         accepted:38       attempted:302   max_delta:180.000                    
+1680   21:08:10  -1085.92658       move:Translate         accepted:24       attempted:314     max_delta:5.000                    
+1700   21:08:11  -1085.92658          move:Insert         accepted:88       attempted:565       species_tag:1         n_species:0     n_cavities: 892
+1720   21:08:12  -1085.92658       move:Translate         accepted:25       attempted:321     max_delta:5.000                    
+1740   21:08:12  -1085.92658       move:Translate         accepted:25       attempted:324     max_delta:5.000                    
+1760   21:08:13  -1085.92658          move:Insert         accepted:90       attempted:582       species_tag:1         n_species:0     n_cavities: 892
+1780   21:08:13  -1085.92658          move:Insert         accepted:92       attempted:588       species_tag:1         n_species:0     n_cavities: 892
+1800   21:08:14  -1085.92658       move:Translate         accepted:25       attempted:340     max_delta:5.000                    
+1820   21:08:14  -1085.92658       move:Translate         accepted:25       attempted:344     max_delta:5.000                    
+1840   21:08:14  -1085.92658          move:Insert         accepted:96       attempted:601       species_tag:1         n_species:0     n_cavities: 892
+1860   21:08:15  -1085.92658          move:Delete         accepted:98       attempted:564       species_tag:1         n_species:0     n_cavities: 892
+1880   21:08:16  -1085.92658          move:Delete        accepted:100       attempted:570       species_tag:1         n_species:0     n_cavities: 892
+1900   21:08:16  -1085.92658          move:Insert        accepted:100       attempted:625       species_tag:1         n_species:0     n_cavities: 892
+1920   21:08:17  -1085.92658          move:Insert        accepted:101       attempted:633       species_tag:1         n_species:0     n_cavities: 892
+1940   21:08:18  -1085.92658          move:Delete        accepted:102       attempted:588       species_tag:1         n_species:0     n_cavities: 892
+1960   21:08:19  -1108.79196       move:Translate         accepted:29       attempted:365     max_delta:5.000                    
+1980   21:08:19  -1085.92658          move:Rotate         accepted:45       attempted:360   max_delta:180.000                    
+2000   21:08:20  -1108.92877          move:Delete        accepted:104       attempted:605       species_tag:1         n_species:1     n_cavities: 892
+2020   21:08:22  -1108.92877          move:Rotate         accepted:46       attempted:369   max_delta:180.000                    
+2040   21:08:23  -1108.94833          move:Delete        accepted:106       attempted:619       species_tag:1         n_species:1     n_cavities: 892
+2060   21:08:25  -1108.94833          move:Insert        accepted:107       attempted:677       species_tag:1         n_species:1     n_cavities: 890
+2080   21:08:26  -1131.94281       move:Translate         accepted:31       attempted:386     max_delta:5.000                    
+2100   21:08:27  -1108.90106          move:Rotate         accepted:50       attempted:381   max_delta:180.000                    
+2120   21:08:29  -1108.83184          move:Insert        accepted:111       attempted:696       species_tag:1         n_species:1     n_cavities: 892
+2140   21:08:30  -1131.88122          move:Insert        accepted:114       attempted:702       species_tag:1         n_species:2     n_cavities: 888
+2160   21:08:31  -1131.89161          move:Rotate         accepted:57       attempted:396   max_delta:180.000                    
+2180   21:08:32  -1108.91175       move:Translate         accepted:33       attempted:407     max_delta:5.000                    
+2200   21:08:34  -1108.87021       move:Translate         accepted:38       attempted:413     max_delta:5.000                    
+2220   21:08:35  -1085.92658       move:Translate         accepted:39       attempted:421     max_delta:5.000                    
+2240   21:08:35  -1085.92658          move:Delete        accepted:119       attempted:677       species_tag:1         n_species:0     n_cavities: 892
+2260   21:08:36  -1108.86014       move:Translate         accepted:40       attempted:427     max_delta:5.000                    
+2280   21:08:37  -1085.92658          move:Delete        accepted:121       attempted:692       species_tag:1         n_species:0     n_cavities: 892
+2300   21:08:37  -1085.92658       move:Translate         accepted:41       attempted:437     max_delta:5.000                    
+2320   21:08:38  -1085.92658          move:Insert        accepted:123       attempted:751       species_tag:1         n_species:0     n_cavities: 892
+2340   21:08:39  -1131.96409          move:Rotate         accepted:67       attempted:426   max_delta:180.000                    
+2360   21:08:40  -1108.94747          move:Insert        accepted:125       attempted:763       species_tag:1         n_species:1     n_cavities: 889
+2380   21:08:42  -1131.86286       move:Translate         accepted:45       attempted:459     max_delta:5.000                    
+2400   21:08:43  -1108.93845          move:Insert        accepted:127       attempted:775       species_tag:1         n_species:1     n_cavities: 889
+2420   21:08:45  -1108.94819          move:Delete        accepted:127       attempted:729       species_tag:1         n_species:1     n_cavities: 892
+2440   21:08:46  -1108.88975          move:Delete        accepted:127       attempted:732       species_tag:1         n_species:1     n_cavities: 892
+2460   21:08:47  -1085.92658          move:Rotate         accepted:67       attempted:449   max_delta:180.000                    
+2480   21:08:47  -1108.97398       move:Translate         accepted:47       attempted:483     max_delta:5.000                    
+2500   21:08:49  -1108.97666       move:Translate         accepted:47       attempted:488     max_delta:5.000                    
+2520   21:08:50  -1108.97853          move:Insert        accepted:131       attempted:811       species_tag:1         n_species:1     n_cavities: 891
+2540   21:08:52  -1131.93962          move:Rotate         accepted:69       attempted:464   max_delta:180.000                    
+2560   21:08:53  -1131.95293          move:Insert        accepted:132       attempted:826       species_tag:1         n_species:2     n_cavities: 890
+2580   21:08:55  -1131.96837          move:Insert        accepted:132       attempted:834       species_tag:1         n_species:2     n_cavities: 888
+2600   21:08:56  -1131.96837       move:Translate         accepted:48       attempted:506     max_delta:5.000                    
+2620   21:08:58  -1131.97809          move:Delete        accepted:131       attempted:786       species_tag:1         n_species:2     n_cavities: 888
+2640   21:08:59  -1154.87551          move:Rotate         accepted:73       attempted:483   max_delta:180.000                    
+2660   21:09:00  -1131.94564       move:Translate         accepted:51       attempted:519     max_delta:5.000                    
+2680   21:09:02  -1108.94205          move:Delete        accepted:134       attempted:800       species_tag:1         n_species:1     n_cavities: 892
+2700   21:09:03  -1108.95160       move:Translate         accepted:52       attempted:530     max_delta:5.000                    
+2720   21:09:04  -1108.95537          move:Insert        accepted:135       attempted:883       species_tag:1         n_species:1     n_cavities: 889
+2740   21:09:06  -1108.97442       move:Translate         accepted:53       attempted:536     max_delta:5.000                    
+2760   21:09:07  -1131.84954          move:Delete        accepted:136       attempted:822       species_tag:1         n_species:2     n_cavities: 890
+2780   21:09:09  -1154.88788          move:Delete        accepted:136       attempted:826       species_tag:1         n_species:3     n_cavities: 886
+2800   21:09:10  -1131.95114          move:Rotate         accepted:79       attempted:514   max_delta:180.000                    
+2820   21:09:11  -1131.99671          move:Delete        accepted:138       attempted:839       species_tag:1         n_species:2     n_cavities: 889
+2840   21:09:13  -1132.00067          move:Insert        accepted:140       attempted:917       species_tag:1         n_species:2     n_cavities: 886
+2860   21:09:14  -1132.00067          move:Insert        accepted:140       attempted:923       species_tag:1         n_species:2     n_cavities: 886
+2880   21:09:16  -1154.92583          move:Insert        accepted:141       attempted:932       species_tag:1         n_species:3     n_cavities: 886
+2900   21:09:17  -1131.97303          move:Delete        accepted:140       attempted:862       species_tag:1         n_species:2     n_cavities: 890
+2920   21:09:19  -1131.95791       move:Translate         accepted:58       attempted:569     max_delta:5.000                    
+2940   21:09:20  -1108.95230          move:Insert        accepted:142       attempted:953       species_tag:1         n_species:1     n_cavities: 890
+2960   21:09:22  -1108.95230          move:Insert        accepted:142       attempted:959       species_tag:1         n_species:1     n_cavities: 890
+2980   21:09:24  -1108.95286       move:Translate         accepted:59       attempted:580     max_delta:5.000                    
+3000   21:09:26  -1131.80897          move:Insert        accepted:144       attempted:972       species_tag:1         n_species:2     n_cavities: 888
+3020   21:09:27  -1131.85125       move:Translate         accepted:60       attempted:587     max_delta:5.000                    
+3040   21:09:28  -1108.96111          move:Delete        accepted:144       attempted:907       species_tag:1         n_species:1     n_cavities: 892
+3060   21:09:30  -1108.95458          move:Rotate         accepted:88       attempted:563   max_delta:180.000                    
+3080   21:09:31  -1131.85742       move:Translate         accepted:63       attempted:602     max_delta:5.000                    
+3100   21:09:33  -1085.92658          move:Delete        accepted:149       attempted:926       species_tag:1         n_species:0     n_cavities: 892
+3120   21:09:33  -1085.92658          move:Delete        accepted:150       attempted:934       species_tag:1         n_species:0     n_cavities: 892
+3140   21:09:34  -1108.98702          move:Rotate         accepted:95       attempted:578   max_delta:180.000                    
+3160   21:09:35  -1155.00250          move:Delete        accepted:151       attempted:947       species_tag:1         n_species:3     n_cavities: 890
+3180   21:09:37  -1131.93511          move:Rotate         accepted:97       attempted:582   max_delta:180.000                    
+3200   21:09:38  -1085.92658          move:Rotate         accepted:98       attempted:588   max_delta:180.000                    
+3220   21:09:38  -1108.86972          move:Insert        accepted:156      attempted:1033       species_tag:1         n_species:1     n_cavities: 892
+3240   21:09:40  -1108.90759          move:Rotate         accepted:99       attempted:596   max_delta:180.000                    
+3260   21:09:41  -1108.94678       move:Translate         accepted:67       attempted:638     max_delta:5.000                    
+3280   21:09:43  -1108.94678          move:Insert        accepted:158      attempted:1050       species_tag:1         n_species:1     n_cavities: 889
+3300   21:09:44  -1108.93769          move:Insert        accepted:158      attempted:1059       species_tag:1         n_species:1     n_cavities: 890
+3320   21:09:46  -1108.91000          move:Insert        accepted:158      attempted:1068       species_tag:1         n_species:1     n_cavities: 890
+3340   21:09:47  -1108.91917          move:Rotate        accepted:103       attempted:615   max_delta:180.000                    
+3360   21:09:48  -1131.97298       move:Translate         accepted:71       attempted:658     max_delta:5.000                    
+3380   21:09:50  -1108.96452          move:Delete        accepted:159      attempted:1009       species_tag:1         n_species:1     n_cavities: 892
+3400   21:09:51  -1131.92148          move:Insert        accepted:161      attempted:1101       species_tag:1         n_species:2     n_cavities: 887
+3420   21:09:53  -1108.96366          move:Delete        accepted:160      attempted:1017       species_tag:1         n_species:1     n_cavities: 892
+3440   21:09:54  -1108.96366          move:Insert        accepted:162      attempted:1118       species_tag:1         n_species:1     n_cavities: 889
+3460   21:09:56  -1108.96366       move:Translate         accepted:75       attempted:674     max_delta:5.000                    
+3480   21:09:57  -1154.83818          move:Insert        accepted:164      attempted:1131       species_tag:1         n_species:3     n_cavities: 885
+3500   21:09:58  -1085.92658       move:Translate         accepted:76       attempted:681     max_delta:5.000                    
+3520   21:09:58  -1085.92658          move:Insert        accepted:165      attempted:1142       species_tag:1         n_species:0     n_cavities: 892
+3540   21:09:59  -1085.92658          move:Delete        accepted:166      attempted:1056       species_tag:1         n_species:0     n_cavities: 892
+3560   21:09:59  -1085.92658          move:Insert        accepted:167      attempted:1157       species_tag:1         n_species:0     n_cavities: 892
+3580   21:10:00  -1085.92658          move:Delete        accepted:168      attempted:1069       species_tag:1         n_species:0     n_cavities: 892
+3600   21:10:00  -1085.92658          move:Rotate        accepted:105       attempted:649   max_delta:180.000                    
+3620   21:10:01  -1085.92658          move:Insert        accepted:170      attempted:1175       species_tag:1         n_species:0     n_cavities: 892
+3640   21:10:01  -1085.92658          move:Delete        accepted:171      attempted:1087       species_tag:1         n_species:0     n_cavities: 892
+3660   21:10:02  -1085.92658          move:Delete        accepted:172      attempted:1093       species_tag:1         n_species:0     n_cavities: 892
+3680   21:10:03  -1085.92658          move:Rotate        accepted:106       attempted:663   max_delta:180.000                    
+3700   21:10:03  -1085.92658          move:Insert        accepted:174      attempted:1199       species_tag:1         n_species:0     n_cavities: 892
+3720   21:10:04  -1085.92658          move:Insert        accepted:174      attempted:1207       species_tag:1         n_species:0     n_cavities: 892
+3740   21:10:04  -1085.92658          move:Insert        accepted:174      attempted:1211       species_tag:1         n_species:0     n_cavities: 892
+3760   21:10:04  -1085.92658          move:Insert        accepted:174      attempted:1217       species_tag:1         n_species:0     n_cavities: 892
+3780   21:10:05  -1108.87976          move:Insert        accepted:175      attempted:1225       species_tag:1         n_species:1     n_cavities: 889
+3800   21:10:06  -1108.84097       move:Translate         accepted:79       attempted:747     max_delta:5.000                    
+3820   21:10:07  -1085.92658       move:Translate         accepted:79       attempted:750     max_delta:5.000                    
+3840   21:10:07  -1108.87051          move:Insert        accepted:180      attempted:1246       species_tag:1         n_species:1     n_cavities: 889
+3860   21:10:07  -1085.92658          move:Rotate        accepted:115       attempted:701   max_delta:180.000                    
+3880   21:10:08  -1085.92658          move:Delete        accepted:181      attempted:1158       species_tag:1         n_species:0     n_cavities: 892
+3900   21:10:08  -1085.92658       move:Translate         accepted:79       attempted:767     max_delta:5.000                    
+3920   21:10:09  -1108.80272       move:Translate         accepted:80       attempted:774     max_delta:5.000                    
+3940   21:10:09  -1085.92658          move:Insert        accepted:182      attempted:1271       species_tag:1         n_species:0     n_cavities: 892
+3960   21:10:10  -1085.92658          move:Insert        accepted:182      attempted:1279       species_tag:1         n_species:0     n_cavities: 892
+3980   21:10:10  -1108.90239          move:Delete        accepted:182      attempted:1180       species_tag:1         n_species:1     n_cavities: 892
+4000   21:10:11  -1085.92658          move:Delete        accepted:183      attempted:1191       species_tag:1         n_species:0     n_cavities: 892
+4020   21:10:11  -1085.92658          move:Insert        accepted:184      attempted:1299       species_tag:1         n_species:0     n_cavities: 892
+4040   21:10:12  -1085.92658          move:Rotate        accepted:119       attempted:733   max_delta:180.000                    
+4060   21:10:13  -1085.92658          move:Delete        accepted:186      attempted:1211       species_tag:1         n_species:0     n_cavities: 892
+4080   21:10:13  -1108.85609          move:Insert        accepted:187      attempted:1314       species_tag:1         n_species:1     n_cavities: 892
+4100   21:10:14  -1108.91043          move:Insert        accepted:188      attempted:1322       species_tag:1         n_species:1     n_cavities: 890
+4120   21:10:15  -1085.92658          move:Delete        accepted:191      attempted:1233       species_tag:1         n_species:0     n_cavities: 892
+4140   21:10:15  -1085.92658          move:Rotate        accepted:123       attempted:748   max_delta:180.000                    
+4160   21:10:16  -1085.92658          move:Rotate        accepted:124       attempted:755   max_delta:180.000                    
+4180   21:10:16  -1085.92658          move:Delete        accepted:193      attempted:1257       species_tag:1         n_species:0     n_cavities: 892
+4200   21:10:17  -1108.89360          move:Delete        accepted:194      attempted:1263       species_tag:1         n_species:1     n_cavities: 892
+4220   21:10:18  -1085.92658          move:Delete        accepted:196      attempted:1268       species_tag:1         n_species:0     n_cavities: 892
+4240   21:10:19  -1154.82492       move:Translate         accepted:88       attempted:832     max_delta:5.000                    
+4260   21:10:20  -1108.91849          move:Delete        accepted:198      attempted:1278       species_tag:1         n_species:1     n_cavities: 892
+4280   21:10:21  -1131.81984          move:Insert        accepted:201      attempted:1383       species_tag:1         n_species:2     n_cavities: 886
+4300   21:10:22  -1085.92658       move:Translate         accepted:88       attempted:843     max_delta:5.000                    
+4320   21:10:22  -1131.75442          move:Rotate        accepted:129       attempted:782   max_delta:180.000                    
+4340   21:10:24  -1131.96321          move:Delete        accepted:202      attempted:1300       species_tag:1         n_species:2     n_cavities: 889
+4360   21:10:25  -1131.96849          move:Rotate        accepted:132       attempted:790   max_delta:180.000                    
+4380   21:10:26  -1154.95784          move:Rotate        accepted:132       attempted:793   max_delta:180.000                    
+4400   21:10:28  -1154.97997          move:Insert        accepted:206      attempted:1417       species_tag:1         n_species:3     n_cavities: 885
+4420   21:10:29  -1154.91095          move:Rotate        accepted:134       attempted:801   max_delta:180.000                    
+4440   21:10:31  -1131.94814          move:Insert        accepted:207      attempted:1433       species_tag:1         n_species:2     n_cavities: 887
+4460   21:10:32  -1131.84333          move:Insert        accepted:208      attempted:1440       species_tag:1         n_species:2     n_cavities: 889
+4480   21:10:33  -1085.92658          move:Delete        accepted:209      attempted:1344       species_tag:1         n_species:0     n_cavities: 892
+4500   21:10:33  -1085.92658          move:Delete        accepted:209      attempted:1352       species_tag:1         n_species:0     n_cavities: 892
+4520   21:10:34  -1085.92658          move:Insert        accepted:209      attempted:1452       species_tag:1         n_species:0     n_cavities: 892
+4540   21:10:34  -1131.77868          move:Rotate        accepted:140       attempted:822   max_delta:180.000                    
+4560   21:10:35  -1085.92658          move:Insert        accepted:212      attempted:1466       species_tag:1         n_species:0     n_cavities: 892
+4580   21:10:35  -1085.92658          move:Rotate        accepted:140       attempted:831   max_delta:180.000                    
+4600   21:10:36  -1085.92658          move:Delete        accepted:213      attempted:1379       species_tag:1         n_species:0     n_cavities: 892
+4620   21:10:36  -1108.82461          move:Insert        accepted:214      attempted:1481       species_tag:1         n_species:1     n_cavities: 891
+4640   21:10:37  -1108.95512          move:Delete        accepted:214      attempted:1390       species_tag:1         n_species:1     n_cavities: 892
+4660   21:10:39  -1108.95512          move:Insert        accepted:215      attempted:1492       species_tag:1         n_species:1     n_cavities: 889
+4680   21:10:40  -1108.95488          move:Rotate        accepted:145       attempted:855   max_delta:180.000                    
+4700   21:10:41  -1108.92122          move:Delete        accepted:215      attempted:1408       species_tag:1         n_species:1     n_cavities: 889
+4720   21:10:43  -1108.98113       move:Translate         accepted:99       attempted:931     max_delta:5.000                    
+4740   21:10:44  -1154.91698          move:Rotate        accepted:151       attempted:868   max_delta:180.000                    
+4760   21:10:46  -1131.87947          move:Insert        accepted:219      attempted:1526       species_tag:1         n_species:2     n_cavities: 890
+4780   21:10:47  -1108.98113          move:Insert        accepted:221      attempted:1532       species_tag:1         n_species:1     n_cavities: 891
+4800   21:10:49  -1108.98113          move:Delete        accepted:220      attempted:1445       species_tag:1         n_species:1     n_cavities: 892
+4820   21:10:51  -1108.94023          move:Insert        accepted:221      attempted:1542       species_tag:1         n_species:1     n_cavities: 890
+4840   21:10:52  -1108.94906          move:Insert        accepted:221      attempted:1554       species_tag:1         n_species:1     n_cavities: 889
+4860   21:10:53  -1108.93368          move:Insert        accepted:221      attempted:1560       species_tag:1         n_species:1     n_cavities: 890
+4880   21:10:54  -1131.84399       move:Translate        accepted:102       attempted:959     max_delta:5.000                    
+4900   21:10:56  -1131.88793          move:Insert        accepted:223      attempted:1573       species_tag:1         n_species:2     n_cavities: 889
+4920   21:10:57  -1108.92943          move:Insert        accepted:223      attempted:1576       species_tag:1         n_species:1     n_cavities: 890
+4940   21:10:59  -1108.94819          move:Insert        accepted:223      attempted:1581       species_tag:1         n_species:1     n_cavities: 889
+4960   21:11:00  -1108.95532       move:Translate        accepted:105       attempted:978     max_delta:5.000                    
+4980   21:11:02  -1131.98236          move:Insert        accepted:225      attempted:1596       species_tag:1         n_species:2     n_cavities: 888
+5000   21:11:03  -1108.95532          move:Insert        accepted:225      attempted:1601       species_tag:1         n_species:1     n_cavities: 889

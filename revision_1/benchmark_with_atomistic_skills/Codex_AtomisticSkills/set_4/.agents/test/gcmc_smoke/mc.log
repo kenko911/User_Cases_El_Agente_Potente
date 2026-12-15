@@ -1,0 +1,7 @@
+MC Step     Time     Epot[eV]     Move Statistics
+0      22:04:13  -1085.92658         Initializing
+20     22:04:15  -1085.92658       move:Translate          accepted:0         attempted:5     max_delta:5.000                    
+40     22:04:15  -1085.92658          move:Delete          accepted:1        attempted:14       species_tag:1         n_species:0     n_cavities: 892
+60     22:04:16  -1085.92658          move:Delete          accepted:3        attempted:21       species_tag:1         n_species:0     n_cavities: 892
+80     22:04:17  -1154.83040          move:Insert          accepted:7        attempted:23       species_tag:1         n_species:3     n_cavities: 885
+100    22:04:19  -1108.93793          move:Rotate          accepted:3        attempted:24   max_delta:180.000                    

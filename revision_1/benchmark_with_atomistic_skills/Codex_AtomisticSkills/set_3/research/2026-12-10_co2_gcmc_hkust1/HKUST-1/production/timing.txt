@@ -1,0 +1,9 @@
+scheme gcmc
+steps 5000
+temperature_K 298.0
+pressure_bar 1.0
+restart_traj research/2026-12-10_co2_gcmc_hkust1/HKUST-1/equilibration/mc.traj
+restart_frame -1
+host_natoms 156
+wall_time_s 86.614251
+steps_per_s 57.727221

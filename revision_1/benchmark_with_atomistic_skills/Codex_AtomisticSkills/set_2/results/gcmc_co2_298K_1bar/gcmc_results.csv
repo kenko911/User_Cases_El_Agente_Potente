@@ -1,0 +1,2 @@
+mof,cif,adsorbate,temperature_K,pressure_bar,equilibration_steps,production_steps,loading_mmol_g,loading_total_mmol_g,qst_kJ_mol,qst_std_kJ_mol,wall_time_s_production,steps_per_s_production,production_json,production_dir
+HKUST-1,mof_structures/HKUST-1.cif,CO2,298.0,1.0,5000,5000,0.03179312191242937,0.03179312191242937,5.297435390446647,1.5721115729815602,422.30472126,11.839791857125968,results/gcmc_co2_298K_1bar/HKUST-1/production_5000/gcmc_results.json,results/gcmc_co2_298K_1bar/HKUST-1/production_5000
