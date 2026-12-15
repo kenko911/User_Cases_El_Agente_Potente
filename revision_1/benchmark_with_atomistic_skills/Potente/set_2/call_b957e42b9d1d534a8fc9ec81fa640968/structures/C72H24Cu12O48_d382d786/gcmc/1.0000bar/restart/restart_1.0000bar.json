@@ -1,0 +1,34 @@
+{
+    "Z_ads": 6,
+    "n_equil": 5000,
+    "n_equil_completed": 5000,
+    "n_prod": 5000,
+    "n_prod_completed": 5000,
+    "moves": {
+        "insertion": {
+            "attempted": 2614,
+            "accepted": 351
+        },
+        "deletion": {
+            "attempted": 2456,
+            "accepted": 345
+        },
+        "translation": {
+            "attempted": 2544,
+            "accepted": 1929
+        },
+        "rotation": {
+            "attempted": 2386,
+            "accepted": 1134
+        }
+    },
+    "rejections": {
+        "insertion_vdw": 1807,
+        "insertion_acc": 456,
+        "insertion_acc_100": 0,
+        "insertion_rej_100": 1807,
+        "deletion_acc": 2111,
+        "deletion_acc_100": 0,
+        "deletion_rej_100": 0
+    }
+}

@@ -1,0 +1,2 @@
+run_uuid,structure,structure_file,adsorbate,temperature_K,pressure_bar,equilibration_steps,production_steps,calculator,model_name,model_head,loading_mmol_g,co2_loading_mmol_g,qst_kJ_mol,qst_std_kJ_mol,wall_time_s_production,steps_per_s_production,production_output_dir
+5ed5a800-e4f5-5526-b90f-d2d426816c60,HKUST-1,./mof_structures/HKUST-1.cif,CO2,298.0,1.0,5000,5000,mace,MACE-MH-1,omat_pbe,0.3815174629491524,0.3815174629491524,12.525636735138113,2.7179545589923397,235.15003259399998,21.2630206547017,research/2026-12-10_5ed5a800_gcmc/HKUST-1_production

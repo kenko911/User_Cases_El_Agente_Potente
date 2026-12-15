@@ -1,0 +1,9 @@
+scheme gcmc
+steps 5000
+temperature_K 298.0
+pressure_bar 1.0
+restart_traj results/abd0f587-73e0-5bb0-a2d6-82e69b931fec/HKUST-1/equil/mc.traj
+restart_frame -1
+host_natoms 156
+wall_time_s 222.448115
+steps_per_s 22.477152

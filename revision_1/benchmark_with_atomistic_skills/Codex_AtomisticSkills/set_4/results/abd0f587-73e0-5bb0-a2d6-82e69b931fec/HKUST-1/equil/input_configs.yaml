@@ -1,0 +1,16 @@
+cif: mof_structures/HKUST-1.cif
+steps: 5000
+temperature_K: 298.0
+pressure_bar: 1.0
+scheme: gcmc
+adsorbate: CO2
+output_dir: results/abd0f587-73e0-5bb0-a2d6-82e69b931fec/HKUST-1/equil
+restart_traj: null
+restart_frame: -1
+calculator: mace
+model_name: MACE-MH-1
+task_name: omat_pbe
+device: auto
+model_tag: null
+output: null
+keep_intermediates: true

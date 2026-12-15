@@ -1,0 +1,4 @@
+Generated 1 structure(s) from directory: /app/mof_structures (.cif/.xyz)
+Relaxation done for C72H24Cu12O48 (steps≤1000, fmax=0.1). Energy: -1107.912080 eV.
+[AI routing] Properties: ['MLFFGCMC'] (conf=0.99) Only MLFFGCMC is relevant: the query specifies CO2 uptake via GCMC, not dynamics, phonons, or other material properties. The workflow should be applied independently to every MOF in ./mof_structures and its aggregated pressure-resolved results saved as CSV.
+GCMC done for C72H24Cu12O48 with CO2 at 1.0 bar and 298.0 K. Uptake=62.97131552426691 g_L, Total interaction energy=-0.9929207039767843 eV.

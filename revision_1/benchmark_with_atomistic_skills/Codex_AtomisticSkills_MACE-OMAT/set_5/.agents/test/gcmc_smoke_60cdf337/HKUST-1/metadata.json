@@ -1,0 +1,23 @@
+{
+  "cif": "mof_structures/HKUST-1.cif",
+  "temperature_K": 298.0,
+  "pressure_bar": 1.0,
+  "equilibration_steps": 2,
+  "production_steps": 2,
+  "model": "MACE-MH-1",
+  "head": "omat_pbe",
+  "co2_reference_energy_ev": -22.865040056345705,
+  "host_energy_ev": -1085.9265813204738,
+  "peng_robinson_phi": 0.9945357132660135,
+  "b_adams": -2.202983226989843,
+  "attempted_by_move": {
+    "insert": 4,
+    "delete": 0,
+    "translate_rotate": 0
+  },
+  "accepted_by_move": {
+    "insert": 0,
+    "delete": 0,
+    "translate_rotate": 0
+  }
+}

@@ -1,0 +1,2 @@
+structure,cif,temperature_K,pressure_bar,equilibration_steps,production_steps,model,head,mean_n_co2,std_n_co2,mean_energy_ev,std_energy_ev,loading_mmol_g,final_n_co2,acceptance_insert,acceptance_delete,acceptance_translate_rotate,run_dir,wall_time_s
+HKUST-1,mof_structures/HKUST-1.cif,298.0,1.0,2,2,MACE-MH-1,omat_pbe,0.0,0.0,-1085.9265813204738,0.0,0.0,0,0.0,0.0,0.0,.agents/test/gcmc_smoke_60cdf337/HKUST-1,1.414253615000007

@@ -1,0 +1,33 @@
+{
+  "adsorbates": [
+    "CO2"
+  ],
+  "temperature_K": 298.0,
+  "source": "simulation",
+  "units": {
+    "pressure_total": "bar",
+    "pressure_partial": "bar",
+    "loading_total": "mmol/g",
+    "loading_by_adsorbate": "mmol/g"
+  },
+  "points": [
+    {
+      "p_total": 1.0,
+      "p_partial": {
+        "CO2": 1.0
+      },
+      "q_total": 0.12717248764971747,
+      "q_by_adsorbate": {
+        "CO2": 0.12717248764971747
+      }
+    }
+  ],
+  "ref": null,
+  "notes": "scheme=gcmc",
+  "wall_time_s": 86.614250723,
+  "steps_per_s": 57.72722107809303,
+  "qst_kJ_mol": 4.405988420825874,
+  "qst_std_kJ_mol": 1.8164822014287278,
+  "qst_n_blocks": 30,
+  "qst_block_size": 6
+}
